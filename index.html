@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gustavo Carvalho | Geologia</title>
+<meta name="description" content="Portfólio de Gustavo Carvalho, estudante de Geologia no IGc-USP.">
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --surface: #fffaf0;
+    --text: #2b2620;
+    --muted: #6f655a;
+    --accent: #9a4f2b;
+    --accent-2: #5d6b3a;
+    --line: #e1d6c2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1915;
+      --surface: #26221c;
+      --text: #efe7d8;
+      --muted: #a89d8c;
+      --accent: #d8895a;
+      --accent-2: #a3b36f;
+      --line: #3a342b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+  a { color: var(--accent); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  /* Navegação */
+  nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; gap: 8px; }
+  nav strong { font-family: Georgia, serif; font-size: 1.1rem; }
+  nav ul { display: flex; gap: 18px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+  nav a { text-decoration: none; color: var(--muted); font-size: .95rem; }
+  nav a:hover { color: var(--accent); }
+
+  /* Topo com camadas de rocha (estratos) */
+  header.hero { padding: 72px 0 56px; position: relative; }
+  header.hero::after {
+    content: ""; display: block; height: 28px; margin-top: 48px; border-radius: 6px;
+    background: linear-gradient(to bottom,
+      #c98b5a 0 20%, #a8683f 20% 38%, #d9b78a 38% 55%, #8a5a38 55% 72%, #b9a37a 72% 86%, #6e7a45 86% 100%);
+    opacity: .85;
+  }
+  .hero .tag { color: var(--accent-2); font-weight: 600; letter-spacing: .04em; font-size: .9rem; text-transform: uppercase; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 8px 0 12px; }
+  .hero p { max-width: 600px; color: var(--muted); font-size: 1.1rem; }
+  .btn { display: inline-block; margin: 8px 10px 0 0; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 1px solid var(--accent); }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.ghost { color: var(--accent); }
+
+  section { padding: 48px 0 8px; }
+  section h2 { font-size: 1.7rem; margin: 0 0 18px; border-bottom: 2px solid var(--line); padding-bottom: 8px; }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .card h3 { margin: 0 0 6px; font-size: 1.15rem; }
+  .meta { font-size: .85rem; color: var(--muted); }
+  .chip { display: inline-block; font-size: .75rem; padding: 2px 10px; border-radius: 99px; background: var(--line); color: var(--text); margin-right: 6px; }
+
+  .timeline { list-style: none; margin: 0; padding: 0; border-left: 3px solid var(--line); }
+  .timeline li { margin: 0 0 18px 18px; position: relative; }
+  .timeline li::before { content: ""; position: absolute; left: -26px; top: 8px; width: 11px; height: 11px; border-radius: 50%; background: var(--accent); }
+
+  .filters { margin-bottom: 16px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .filters button {
+    cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+    padding: 6px 14px; border-radius: 99px; font: inherit; font-size: .9rem;
+  }
+  .filters button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  footer { margin-top: 64px; padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Gustavo Carvalho</strong>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Geologia · IGc-USP</span>
+    <h1>Olá, eu sou o Gustavo.</h1>
+    <p>Estudante de Geologia na USP. Aqui eu registro o que aprendo, os projetos que construo e as ideias que surgem pelo caminho.</p>
+    <a class="btn primary" href="#projetos">Ver projetos</a>
+    <a class="btn ghost" href="#blog">Ler o blog</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <div class="card">
+      <!-- EDITE: escreva aqui sua apresentação, em primeira pessoa. -->
+      <p>Sou estudante de Geologia no Instituto de Geociências da USP. Gosto de entender como a Terra funciona e de unir ciência, tecnologia e organização nos estudos.</p>
+      <p>Este espaço é um registro aberto da minha trajetória: o que estou estudando, o que estou construindo e no que tenho interesse de atuar.</p>
+      <p><strong>Interesses:</strong> <span class="chip">Geologia</span><span class="chip">Tecnologia</span><span class="chip">Pesquisa</span></p>
+    </div>
+  </section>
+
+  <section id="formacao">
+    <h2>Formação</h2>
+    <ul class="timeline">
+      <li>
+        <strong>Bacharelado em Geologia</strong> · Instituto de Geociências, USP
+        <div class="meta">Em andamento</div>
+      </li>
+      <li>
+        <strong>Técnico em Química</strong> · CEPHAS
+        <div class="meta">Concluído</div>
+      </li>
+      <!-- Para adicionar cursos, copie um bloco <li>...</li> -->
+    </ul>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="grid">
+      <!-- EXEMPLOS: troque pelos seus projetos reais. -->
+      <article class="card">
+        <h3>Projeto de exemplo 1</h3>
+        <p class="meta">Descreva em uma ou duas linhas o que é, qual problema resolve e o que você usou.</p>
+        <span class="chip">Python</span><span class="chip">Em andamento</span>
+      </article>
+      <article class="card">
+        <h3>Projeto de exemplo 2</h3>
+        <p class="meta">Pode ser um trabalho de campo, uma análise de dados, um relatório ou um projeto pessoal.</p>
+        <span class="chip">Geologia</span><span class="chip">Concluído</span>
+      </article>
+      <article class="card">
+        <h3>Projeto de exemplo 3</h3>
+        <p class="meta">Adicione links para o repositório, relatório ou apresentação quando houver.</p>
+        <span class="chip">Pesquisa</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Blog e ideias</h2>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="posts"></div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <div class="card">
+      <p>Quer conversar sobre Geologia, projetos ou oportunidades? Me encontre por aqui:</p>
+      <!-- EDITE: troque o "#" pelos seus links reais. -->
+      <a class="btn ghost" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn ghost" href="#" target="_blank" rel="noopener">E-mail</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> Gustavo Carvalho. Feito com curiosidade e café.</div>
+</footer>
+
+<script>
+  /* ===== POSTS =====
+     Para publicar algo novo, adicione um bloco no topo desta lista.
+     categorias sugeridas: "Geologia", "Estudos", "Projetos", "Ideias" */
+  const posts = [
+    { titulo: "Bem-vindo ao meu portfólio", data: "2026-12-01", categoria: "Ideias",
+      resumo: "Por que criei este espaço e o que pretendo registrar aqui.", link: "#" },
+    { titulo: "Exemplo de post de Geologia", data: "2026-11-20", categoria: "Geologia",
+      resumo: "Substitua por um resumo sobre uma aula, saída de campo ou conceito que você aprendeu.", link: "#" },
+    { titulo: "Exemplo de post sobre estudos", data: "2026-11-10", categoria: "Estudos",
+      resumo: "Métodos, organização e lições aprendidas ao longo do semestre.", link: "#" }
+  ];
+
+  const filtros = document.getElementById("filters");
+  const lista = document.getElementById("posts");
+  const categorias = ["Todos", ...new Set(posts.map(p => p.categoria))];
+  let atual = "Todos";
+
+  function formatarData(iso) {
+    const [a, m, d] = iso.split("-");
+    return `${d}/${m}/${a}`;
+  }
+
+  function renderizar() {
+    filtros.innerHTML = "";
+    categorias.forEach(c => {
+      const b = document.createElement("button");
+      b.textContent = c;
+      if (c === atual) b.className = "active";
+      b.onclick = () => { atual = c; renderizar(); };
+      filtros.appendChild(b);
+    });
+
+    lista.innerHTML = "";
+    posts
+      .filter(p => atual === "Todos" || p.categoria === atual)
+      .sort((a, b) => b.data.localeCompare(a.data))
+      .forEach(p => {
+        const el = document.createElement("article");
+        el.className = "card";
+        el.innerHTML = `
+          <span class="chip">${p.categoria}</span>
+          <span class="meta">${formatarData(p.data)}</span>
+          <h3><a href="${p.link}">${p.titulo}</a></h3>
+          <p class="meta">${p.resumo}</p>`;
+        lista.appendChild(el);
+      });
+  }
+
+  renderizar();
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
